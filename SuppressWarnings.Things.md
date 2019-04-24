@@ -13,7 +13,7 @@
 <dependency>
   <groupId>com.suppresswarnings</groupId>
   <artifactId>com.suppresswarnings.things</artifactId>
-  <version>1.0.5</version>
+  <version>1.0.6</version>
 </dependency>
 ```
 
@@ -66,3 +66,6 @@ public class Example implements Things {
 * 1. 其中value是String类型，
 * 1. 如果注解在方法上就是命令（方法是固定格式：`public String test(String input)）
 * 1. 如果注解在其他地方就是普通说明（后期可能会对类上面的注解进行解析）
+
+### changeLog
+* 二维码不再弹框展示
