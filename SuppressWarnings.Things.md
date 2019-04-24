@@ -1,0 +1,58 @@
+# SuppressWarnings.Things 让你通过公众号控制自己写的程序
+
+## 直接Get Started
+
+`<dependency>
+  <groupId>com.suppresswarnings</groupId>
+  <artifactId>com.suppresswarnings.things</artifactId>
+  <version>1.0.5</version>
+</dependency>`
+
+在你的项目中的pom.xml加入这个依赖，然后开始写代码。
+
+### Example如下
+
+`
+import com.suppresswarnings.things.SuppressWarnings;
+import com.suppresswarnings.things.Things;
+import com.suppresswarnings.things.ThingsManager;
+
+@SuppressWarnings("测试Things是否可以")
+public class Example implements Things {
+
+    public static void main(String[] args) {
+        ThingsManager.connect(new Example());
+    }
+
+    @SuppressWarnings("测试一下")
+    public String test(String input) {
+        System.out.println("输入： " + input);
+
+        return SUCCESS;
+    }
+
+    @Override
+    public String description() {
+        return "测试Things是否可用";
+    }
+
+    @Override
+    public String exception(String error) {
+        System.err.println("Error: " + error);
+
+
+        return "error";
+    }
+}
+`
+
+### 运行main方法，会弹出二维码，扫码就可以使用了
+`在公众号「素朴网联」输入对应的命令就可以直达程序`
+
+## 解说
+* 1.程序入口main方法，`ThingsManager.connect(new Example());`
+* 2.实现Things接口，` implements Things`
+* 3.使用注解com.suppresswarnings.things.SuppressWarnings，`@SuppressWarnings("测试一下")`，
+** 其中value是String类型，
+** 如果注解在方法上就是命令（方法是固定格式：`public String test(String input)`）
+** 如果注解在其他地方就是普通说明（后期可能会对类上面的注解进行解析）
