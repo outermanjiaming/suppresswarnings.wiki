@@ -1,4 +1,5 @@
-# SuppressWarnings.Things 让你通过公众号控制自己写的程序
+##  SuppressWarnings.Things 
+## 让你通过公众号控制自己写的程序
 
 ## 直接Get Started
 
@@ -50,6 +51,7 @@ public class Example implements Things {
 
 ### 运行main方法，会弹出二维码，扫码就可以使用了
 `在公众号「素朴网联」输入对应的命令就可以直达程序`
+
 
 ## 解说
 * 程序入口main方法，`ThingsManager.connect(new Example());`
