@@ -25,6 +25,9 @@
 import com.suppresswarnings.things.SuppressWarnings;
 import com.suppresswarnings.things.Things;
 import com.suppresswarnings.things.ThingsManager;
+import com.suppresswarnings.things.qr.FileQR;
+import com.suppresswarnings.things.qr.JFrameQR;
+import com.suppresswarnings.things.qr.ScreenQR;
 
 @SuppressWarnings("测试Things是否可以")
 public class Example implements Things {
@@ -43,6 +46,17 @@ public class Example implements Things {
     @Override
     public String description() {
         return "测试Things是否可用";
+    }
+
+    /**
+    *
+    *新增逻辑
+    */
+    @Override
+    public void showQRCode(String qrCodeImageAbsolutePath, String text) {
+        ScreenQR.show(qrCodeImageAbsolutePath, text);
+        //FileQR.show(qrCodeImageAbsolutePath, text);
+        //JFrameQR.show(qrCodeImageAbsolutePath, text);
     }
 
     @Override
