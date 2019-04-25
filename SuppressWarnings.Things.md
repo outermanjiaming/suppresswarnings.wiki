@@ -4,7 +4,7 @@
 ## 让你通过公众号控制自己写的程序
 * 应用场景1: 通过命令查看自己的服务器运行状态
 * 应用场景2: 查看我的树莓派当前的运行情况
-* 应用场景3: 通过命令控制硬件设备：开灯，关灯，打开电视
+* 应用场景3: 通过命令控制硬件设备：开灯，关灯，打开电视，播放音乐，...
 * 应用场景N: 通过命令控制任何程序
 
 ## 直接Get Started
@@ -13,7 +13,7 @@
 <dependency>
   <groupId>com.suppresswarnings</groupId>
   <artifactId>com.suppresswarnings.things</artifactId>
-  <version>1.0.6</version>
+  <version>1.0.7</version>
 </dependency>
 ```
 
