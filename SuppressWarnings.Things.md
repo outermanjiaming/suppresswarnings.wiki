@@ -13,7 +13,7 @@
 <dependency>
   <groupId>com.suppresswarnings</groupId>
   <artifactId>com.suppresswarnings.things</artifactId>
-  <version>1.0.7</version>
+  <version>1.0.8</version>
 </dependency>
 ```
 
@@ -69,3 +69,4 @@ public class Example implements Things {
 
 ### changeLog
 * 二维码不再弹框展示
+* 支持在树莓派运行输出二维码到屏幕
