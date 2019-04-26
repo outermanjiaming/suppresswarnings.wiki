@@ -36,6 +36,7 @@ public class Example implements Things {
         ThingsManager.connect(new Example());
     }
 
+    // 注意：这里是com.suppresswarnings.things.SuppressWarnings
     @SuppressWarnings("测试一下")
     public String test(String input) {
         System.out.println("输入： " + input);
@@ -54,16 +55,18 @@ public class Example implements Things {
     */
     @Override
     public void showQRCode(String qrCodeImageAbsolutePath, String text) {
-        ScreenQR.show(qrCodeImageAbsolutePath, text);
+        //将二维码打印到屏幕，适合服务器运行；
+        //ScreenQR.show(qrCodeImageAbsolutePath, text);
+        //将二维码写入本地文件，都适合，
         //FileQR.show(qrCodeImageAbsolutePath, text);
-        //JFrameQR.show(qrCodeImageAbsolutePath, text);
+        //将二维码输出到弹框显示，适合本机运行（mac或者windows都可以）
+        JFrameQR.show(qrCodeImageAbsolutePath, text);
     }
 
     @Override
     public String exception(String error) {
         System.err.println("Error: " + error);
-
-
+        //这里最好停机或者调用命令重启该服务，一般网络异常或者请求参数异常，或者服务器挂了，会调用这个方法。
         return "error";
     }
 }
