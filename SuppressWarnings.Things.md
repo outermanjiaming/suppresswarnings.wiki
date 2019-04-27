@@ -1,5 +1,5 @@
 ##  SuppressWarnings.Things 
-* 如果需要更高级的功能，可以私聊我
+![SuppressWarnings.Things](http://suppresswarnings.com/things.case.png)
 
 ## 让你通过公众号控制自己写的程序
 * 应用场景1: 通过命令查看自己的服务器运行状态
