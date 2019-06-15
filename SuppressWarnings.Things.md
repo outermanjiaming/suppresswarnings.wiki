@@ -7,13 +7,13 @@
 * 应用场景3: 通过命令控制硬件设备：开灯，关灯，打开电视，播放音乐，...
 * 应用场景N: 通过命令控制任何程序
 
-## 直接Get Started
+## Get Started
 
 ```xml
 <dependency>
   <groupId>com.suppresswarnings</groupId>
   <artifactId>com.suppresswarnings.things</artifactId>
-  <version>1.0.8</version>
+  <version>1.0.13</version>
 </dependency>
 ```
 
@@ -87,3 +87,4 @@ public class Example implements Things {
 ### changeLog
 * 二维码不再弹框展示
 * 支持在树莓派运行输出二维码到屏幕
+* 保持心跳连接
